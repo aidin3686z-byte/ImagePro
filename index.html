@@ -257,8 +257,8 @@ function loadAd(){
  // بدون allow-same-origin: لا يستطيع كود الإعلان قراءة صفحة التطبيق أو الصور
  adFrame.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox');
  adFrame.srcdoc=`<body style="margin:0;overflow:hidden"><script>
-atOptions={'key':'6644dd900585a62499d7e5c663dd5125','format':'iframe','height':50,'width':320,'params':{}};
-<\/script><script data-cfasync="false" src="https://bellnewyork.org/22/6644dd900585a62499d7e5c663dd5125"><\/script><script>
+atOptions={'key':'ebeee20a3ff6e1664d7bfb414342fafa','format':'iframe','height':50,'width':320,'params':{}};
+<\/script><script data-cfasync="false" src="https://bauval.org/22/ebeee20a3ff6e1664d7bfb414342fafa"><\/script><script>
 var n=0,t=setInterval(function(){var ok=document.querySelector('iframe,img,ins');if(ok||++n>20){clearInterval(t);parent.postMessage(ok?'ad-ok':'ad-fail','*')}},500);
 <\/script>`;
  const box=document.createElement('div');box.append('إعلان',adFrame);$('#ad').append(box);
